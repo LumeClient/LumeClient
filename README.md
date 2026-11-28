@@ -12,4 +12,4 @@ Building modern, fast, and lightweight tools for **Minecraft**. 
 #### 📫 Contact & Links
 
 * **GitHub**: @LumeClient
-* **Email**: your-email@domain.com *(замените на ваш новый ящик, если хотите указать почту для связи)*
+* **Email**: thelumeclient@gmail.com

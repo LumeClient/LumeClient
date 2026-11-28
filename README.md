@@ -13,3 +13,4 @@ Building modern, fast, and lightweight tools for **Minecraft**. 
 
 * **GitHub**: @LumeClient
 * **Email**: thelumeclient@gmail.com
+* **Telegram**: https://t.me/wewwa

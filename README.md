@@ -1,16 +1,15 @@
-## Hi there 👋
+#### Welcome to Lume 👋
 
-<!--
-**LumeClient/LumeClient** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building modern, fast, and lightweight tools for **Minecraft**. 
 
-Here are some ideas to get you started:
+#### 🚀 Our Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Lume Launcher** — A fast, modern Minecraft launcher with built-in **Modrinth** & **CurseForge** catalogs, instance management, 3D skin preview, and Microsoft/Offline account support.
+* **Lume Client Mod** — An all-in-one PvP & utility client mod for **Fabric 1.21.4** featuring customizable HUD modules, Minimap, Waypoints, Crosshair Editor, Zoom, Toggle Sprint, and more.
+
+🚧 *Both projects are currently in active development. Stay tuned for upcoming public releases!* 
+
+#### 📫 Contact & Links
+
+* **GitHub**: @LumeClient
+* **Email**: your-email@domain.com *(замените на ваш новый ящик, если хотите указать почту для связи)*
